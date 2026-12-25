@@ -1,14 +1,16 @@
 {
   "package": "com.purpleplay.tv",
-  "versionName": "1.9.1",
-  "versionCode": 10901,
-  "apkUrl": "https://github.com/tiagohintz/purpleplay-releases/releases/download/v1.9.1/PurplePlay-1.9.1.apk",
-  "sha256": "d8702051ebbc5ecf2a332d6e14b3ecc55e58d4c87fed2a776c6bf7a5fa19a796",
-  "size": 7617172,
+  "versionName": "1.9.2",
+  "versionCode": 10902,
+  "apkUrl": "https://github.com/tiagohintz/purpleplay-releases/releases/download/v1.9.2/PurplePlay-1.9.2.apk",
+  "sha256": "5cebc2227adcbbd1fa231d4055ff0c9c0801be813047c1c0e690e22ded8fd8c9",
+  "size": 7617628,
   "required": false,
   "minVersionCode": 10801,
   "changelog": [
-    "Teste do fluxo OTA (download, verificação e instalador)"
+    "OTA: checagem automática em todo boot",
+    "Reaproveita APK já baixado se o app for encerrado",
+    "Limpeza automática de APK inválido/antigo"
   ],
   "data": {
     "version": 4,
@@ -16,5 +18,5 @@
     "sha256": "8ea699ef7505df59b6037e1bfc30a12c562461887073e232029e35adcb3c3d31",
     "size": 991141
   },
-  "publishedAt": "2026-12-25T19:13:36.543Z"
+  "publishedAt": "2026-12-25T19:22:13.207Z"
 }
