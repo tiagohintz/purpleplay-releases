@@ -10,13 +10,14 @@
   "changelog": [
     "OTA: checagem automática em todo boot",
     "Reaproveita APK já baixado se o app for encerrado",
-    "Limpeza automática de APK inválido/antigo"
+    "Limpeza automática de APK inválido/antigo",
+    "Atualização de listas via OTA de dados (v5)"
   ],
   "data": {
-    "version": 4,
+    "version": 5,
     "url": "https://tiagohintz.github.io/purpleplay-releases/data.json",
     "sha256": "8ea699ef7505df59b6037e1bfc30a12c562461887073e232029e35adcb3c3d31",
     "size": 991141
   },
-  "publishedAt": "2026-12-25T19:22:13.207Z"
+  "publishedAt": "2026-12-25T19:31:03.023Z"
 }
