@@ -1,17 +1,14 @@
 {
   "package": "com.purpleplay.tv",
-  "versionName": "1.9.0",
-  "versionCode": 10900,
-  "apkUrl": "https://github.com/tiagohintz/purpleplay-releases/releases/download/v1.9.0/PurplePlay-1.9.0.apk",
-  "sha256": "8e46b9bdb2b3a8fe4a1e42384ea8d6186b5f85f6948f83baa34d2d3778e10734",
+  "versionName": "1.9.1",
+  "versionCode": 10901,
+  "apkUrl": "https://github.com/tiagohintz/purpleplay-releases/releases/download/v1.9.1/PurplePlay-1.9.1.apk",
+  "sha256": "d8702051ebbc5ecf2a332d6e14b3ecc55e58d4c87fed2a776c6bf7a5fa19a796",
   "size": 7617172,
   "required": false,
   "minVersionCode": 10801,
   "changelog": [
-    "Atualização automática (OTA) com verificação e download seguro",
-    "Instalador integrado (confirmação na tela do Android)",
-    "Atualização de listas/catálogo via OTA de dados",
-    "Catálogo de canais validado com Discovery, HBO, Notícias e 4K"
+    "Teste do fluxo OTA (download, verificação e instalador)"
   ],
   "data": {
     "version": 4,
@@ -19,5 +16,5 @@
     "sha256": "8ea699ef7505df59b6037e1bfc30a12c562461887073e232029e35adcb3c3d31",
     "size": 991141
   },
-  "publishedAt": "2026-12-25T19:10:08.226Z"
+  "publishedAt": "2026-12-25T19:13:36.543Z"
 }
