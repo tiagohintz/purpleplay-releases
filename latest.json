@@ -1,16 +1,16 @@
 {
   "package": "com.purpleplay.tv",
-  "versionName": "1.9.5",
-  "versionCode": 10905,
-  "apkUrl": "https://github.com/tiagohintz/purpleplay-releases/releases/download/v1.9.5/PurplePlay-1.9.5.apk",
-  "sha256": "827c10ff15f1646c1df9684b15fcdb6846c37b2d57b69dd5d38f7a6e4a3fe3a4",
-  "size": 7568892,
+  "versionName": "1.9.6",
+  "versionCode": 10906,
+  "apkUrl": "https://github.com/tiagohintz/purpleplay-releases/releases/download/v1.9.6/PurplePlay-1.9.6.apk",
+  "sha256": "b5db120471d6e1c336fa764776c5c30262e317f7c397bf0f72cb78e5d24537c6",
+  "size": 7574060,
   "required": false,
   "minVersionCode": 10801,
   "changelog": [
-    "Nova opção em Configurações: abrir o app em Home, Canais, Filmes ou Séries",
-    "Menu de Configurações redesenhado: Geral, Listas e Atualizações",
-    "Melhorias de navegação pelo controle remoto e estado vazio nas abas"
+    "Versão mobile reformulada: layout responsivo em retrato e paisagem com navegação por toque",
+    "Player com controles touch: pausar, avançar/retroceder, progresso e troca de canais",
+    "Menu de canais mobile rolável com carregamento contínuo e Configurações adaptadas para celular"
   ],
   "data": {
     "version": 6,
@@ -18,5 +18,5 @@
     "sha256": "b52e4bb62cd319cee59e136242118ca11aa3b252b457ce849835e26cbdc2144a",
     "size": 615756
   },
-  "publishedAt": "2026-12-29T23:07:37.546Z"
+  "publishedAt": "2026-12-30T02:33:23.077Z"
 }
