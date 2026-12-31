@@ -1,22 +1,23 @@
 {
   "package": "com.purpleplay.tv",
-  "versionName": "1.9.6",
-  "versionCode": 10906,
-  "apkUrl": "https://github.com/tiagohintz/purpleplay-releases/releases/download/v1.9.6/PurplePlay-1.9.6.apk",
-  "sha256": "b5db120471d6e1c336fa764776c5c30262e317f7c397bf0f72cb78e5d24537c6",
-  "size": 7574060,
+  "versionName": "1.9.7",
+  "versionCode": 10907,
+  "apkUrl": "https://github.com/tiagohintz/purpleplay-releases/releases/download/v1.9.7/PurplePlay-1.9.7.apk",
+  "sha256": "5e228d91979c38c9eb07397e936b7872d11c31522d697fe08ae9eb41122479ba",
+  "size": 7613532,
   "required": false,
   "minVersionCode": 10801,
   "changelog": [
-    "Versão mobile reformulada: layout responsivo em retrato e paisagem com navegação por toque",
-    "Player com controles touch: pausar, avançar/retroceder, progresso e troca de canais",
-    "Menu de canais mobile rolável com carregamento contínuo e Configurações adaptadas para celular"
+    "Player mobile não fica mais preso em carregando/erro: controles de voltar, canais, anterior/próximo e tentar novamente sempre acessíveis",
+    "Busca no mobile por canais, filmes e séries, com filtros e resultados agrupados",
+    "Grupos de canais no menu de canais mobile",
+    "Listas atualizadas (2027): canais com espelhos de stream, 1600 filmes e 500 séries validados"
   ],
   "data": {
-    "version": 6,
+    "version": 7,
     "url": "https://tiagohintz.github.io/purpleplay-releases/data.json",
-    "sha256": "b52e4bb62cd319cee59e136242118ca11aa3b252b457ce849835e26cbdc2144a",
-    "size": 615756
+    "sha256": "9757c5ecdb1c7e9a1a2a24b0a7af9286526d3a5c3756d26512105c2998794629",
+    "size": 798812
   },
-  "publishedAt": "2026-12-30T02:33:23.077Z"
+  "publishedAt": "2026-12-31T15:58:19.283Z"
 }
