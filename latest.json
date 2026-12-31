@@ -1,23 +1,22 @@
 {
   "package": "com.purpleplay.tv",
-  "versionName": "1.9.7",
-  "versionCode": 10907,
-  "apkUrl": "https://github.com/tiagohintz/purpleplay-releases/releases/download/v1.9.7/PurplePlay-1.9.7.apk",
-  "sha256": "5e228d91979c38c9eb07397e936b7872d11c31522d697fe08ae9eb41122479ba",
-  "size": 7613532,
+  "versionName": "1.9.8",
+  "versionCode": 10908,
+  "apkUrl": "https://github.com/tiagohintz/purpleplay-releases/releases/download/v1.9.8/PurplePlay-1.9.8.apk",
+  "sha256": "969c1437c75e2b82712dd62eebc7d8196cd1f1aa2f31853411a1f082332843e8",
+  "size": 7622496,
   "required": false,
   "minVersionCode": 10801,
   "changelog": [
-    "Player mobile não fica mais preso em carregando/erro: controles de voltar, canais, anterior/próximo e tentar novamente sempre acessíveis",
-    "Busca no mobile por canais, filmes e séries, com filtros e resultados agrupados",
-    "Grupos de canais no menu de canais mobile",
-    "Listas atualizadas (2027): canais com espelhos de stream, 1600 filmes e 500 séries validados"
+    "Corrige filmes e séries: fonte anterior redirecionava para um vídeo de bloqueio/servidor central",
+    "Filmes e séries atualizados pela lista CanaisBR02 (2027): 1600 filmes e 500 séries",
+    "Canais mantidos com a lista validada (345 canais com espelhos de stream)"
   ],
   "data": {
-    "version": 7,
+    "version": 8,
     "url": "https://tiagohintz.github.io/purpleplay-releases/data.json",
-    "sha256": "9757c5ecdb1c7e9a1a2a24b0a7af9286526d3a5c3756d26512105c2998794629",
-    "size": 798812
+    "sha256": "9b437fb3d527468e761900deac05fa084407ad89d51a900fa8f4cc858a688ad7",
+    "size": 796468
   },
-  "publishedAt": "2026-12-31T15:58:19.283Z"
+  "publishedAt": "2026-12-31T23:12:18.983Z"
 }
