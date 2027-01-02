@@ -1,22 +1,23 @@
 {
   "package": "com.purpleplay.tv",
-  "versionName": "1.9.8",
-  "versionCode": 10908,
-  "apkUrl": "https://github.com/tiagohintz/purpleplay-releases/releases/download/v1.9.8/PurplePlay-1.9.8.apk",
-  "sha256": "969c1437c75e2b82712dd62eebc7d8196cd1f1aa2f31853411a1f082332843e8",
-  "size": 7622496,
+  "versionName": "1.9.9",
+  "versionCode": 10909,
+  "apkUrl": "https://github.com/tiagohintz/purpleplay-releases/releases/download/v1.9.9/PurplePlay-1.9.9.apk",
+  "sha256": "12ac77d248c525fdf0231c3ba0ca1cff1f5d1e90891bc5f925544249d7358053",
+  "size": 7644720,
   "required": false,
   "minVersionCode": 10801,
   "changelog": [
-    "Corrige filmes e séries: fonte anterior redirecionava para um vídeo de bloqueio/servidor central",
-    "Filmes e séries atualizados pela lista CanaisBR02 (2027): 1600 filmes e 500 séries",
-    "Canais mantidos com a lista validada (345 canais com espelhos de stream)"
+    "Corrige canais no Motorola: prioriza o espelho dorencdn e falha rápido em erro de DNS",
+    "Filmes atualizados: nova fonte validada (CanaisBR03/04) com espelhos de stream",
+    "Séries: 500 séries validadas com até 2 fontes por episódio (CanaisBR01 + Filmes-Series)",
+    "Player nativo: retry em VOD 404/5xx e troca rápida para a próxima fonte"
   ],
   "data": {
-    "version": 8,
+    "version": 9,
     "url": "https://tiagohintz.github.io/purpleplay-releases/data.json",
-    "sha256": "9b437fb3d527468e761900deac05fa084407ad89d51a900fa8f4cc858a688ad7",
-    "size": 796468
+    "sha256": "d4addedca0a40165a2d7b42116a8a175e8e204853087ef0f4764ef2a287aec57",
+    "size": 1107619
   },
-  "publishedAt": "2026-12-31T23:12:18.983Z"
+  "publishedAt": "2027-01-02T01:20:36.799Z"
 }
